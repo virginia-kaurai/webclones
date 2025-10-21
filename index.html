@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Navbar Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<link rel="stylesheet" href="style.css">
+<body class="bg-white">
+
+  <!-- Top Navbar -->
+  <div class="w-full bg-[#f9f3f1] border-b border-gray-300 text-sm text-gray-700">
+    <div class="max-w-screen-xl mx-auto flex justify-between items-center px-4 py-2">
+
+      <!-- Left Section -->
+      <div class="flex items-center space-x-4">
+        <a href="#" class="hover:underline">Shop for Home</a>
+        <a href="#" class="font-semibold text-gray-900 border-l border-gray-300 pl-4 hover:underline">Workplace</a>
+      </div>
+
+      <!-- Middle Section -->
+      <div class="hidden md:flex items-center space-x-6">
+        <a href="#" class="hover:underline">Where to Buy</a>
+        <a href="#" class="hover:underline">Customer Service</a>
+        <a href="#" class="hover:underline">Contact Us</a>
+        <a href="#" class="hover:underline">Become a Dealer</a>
+      </div>
+
+      <!-- Right Section -->
+      <div class="flex items-center space-x-2">
+        <!-- Simple flag icon (you can replace with any icon later) -->
+        <div class="w-4 h-3 bg-gray-600"></div>
+        <a href="#" class="hover:underline">Change Location</a>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!--Bottom nav bar-->
+
+  <div class="bg-white">
+    <div class="flex flex-col md:flex-row justify-between items-center py-4 px-6">
+      <!-- Logo -->
+      <h1 class="text-xl font-bold mb-4 md:mb-0">Herman Miller</h1>
+      
+      <!-- Navigation -->
+      <ul class="text-black font-semibold flex flex-wrap justify-center gap-4 md:gap-6">  
+        <li><a href="#" class="hover:text-gray-600">Products</a></li>
+        <li><a href="#" class="hover:text-gray-600">Solutions</a></li>
+        <li><a href="#" class="hover:text-gray-600">Resources</a></li>
+        <li><a href="#" class="hover:text-gray-600">Knowledge</a></li>
+        <li><a href="#" class="hover:text-gray-600">Stories</a></li>
+        <li><a href="#" class="hover:text-gray-600">Work from Home</a></li>
+        <li><a href="#" class="hover:text-gray-600">About</a></li>
+        <li><a href="#" class="hover:text-gray-600">Customer</a></li>
+      </ul>
+
+      <input class="border border-gray-400 rounded-md p-3" type="text" placeholder="search">
+    </div>
+
+    <!--content-->
+    <div id="page1" class="relative w-full h-screen bg-center bg-no-repeat bg-contain bg-cover z-0">
+      <div class="absolute inset-0 z-10 px-8 md:px-16">
+        <div class="grid grid-cols-1 h-full items-center">
+          <div class="max-w-md">
+            <!-- Grid container for content -->
+            <div class="grid grid-cols-1 gap-y-6">
+              <!-- Column 1: Heading -->
+              <h1 class="text-4xl md:text-5xl font-bold">Bay Work Pod</h1>
+              
+              <!-- Column 2: Description -->
+              <p class="text-xl md:text-2xl font-light leading-relaxed">
+                Great for taking a call. Also ideal<br>
+                for focused work and privacy,<br>
+                resetting or reflection.
+              </p>
+              
+              <!-- Column 3: Divider -->
+              <div class="w-full h-px bg-gray-300"></div>
+              
+              <!-- Column 4: Button -->
+              <button class="bg-black text-white font-semibold px-6 py-3 rounded-md hover:bg-gray-800 transition duration-300 w-fit">
+                Explore now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--images-->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10 px-8 justify-items-center">
+      
+      <!--first image-->
+      <div class="max-w-xs text-center overflow-hidden">
+        <img src="herner images/ig_home_london_showroom_20241029.jpg.rendition.480.480.jpg.jpeg" alt="london showroom" class="w-full h-auto rounded-lg transition-transform duration-700 ease-out hover:scale-110">
+        <div class="mt-4">
+          <a href="#" class="font-bold text-lg block hover:text-gray-600">Now open in Clerkwell</a>
+          <a href="#" class="text-gray-600 text-sm block mt-2 hover:text-gray-800">New Herman Miller showroom and store in London</a>
+        </div>
+      </div>
+
+      <!--second image-->
+      <div class="max-w-xs text-center overflow-hidden">
+        <img src="herner images/ig_home_civic_tables_20240425.jpg.rendition.768.768.jpg.jpeg" alt="civic table" class="w-full h-auto rounded-lg  transition-transform duration-700 ease-out hover:scale-110">
+        <div class="mt-4">
+          <a href="#" class="font-bold text-lg block hover:text-gray-600">More Ways to top-off your space</a>
+          <a href="#" class="text-gray-600 text-sm block mt-2 hover:text-gray-800">Through variety in height shape and finish, civic tables offer you more freedom of expression</a>
+        </div>
+      </div>
+
+      <!--third image-->
+      <div class="max-w-xs text-center overflow-hidden">
+        <img src="herner images/ig_home_oe1_20240124.jpg.rendition.768.768.jpg.jpeg" alt="office equipment" class="w-full h-auto rounded-lg transition-transform duration-700 ease-out hover:scale-110">
+        <div class="mt-4">
+          <a href="#" class="font-bold text-lg block hover:text-gray-600">O1EO workspace connection enhanced</a>
+          <a href="#" class="text-gray-600 text-sm block mt-2 hover:text-gray-800">O1EO gives workspaces and people even more ways to reconfigure workspace</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+            <!--text-content-->
+
+            <div class="flex items-center justify-center text-3xl text-bold font-bold sm:text-2xl md:text-4xl  ">
+
+              <p class="text-gray-700 my-16">
+                At Herman Miller, we want you to do great<br>
+                things. That’s why we make problem-<br>
+                solving designs that are as beautiful as<br>
+                they are useful.
+              </p>
+            </div>
+
+<section class="bg-[#1b2431] min-h-screen flex flex-col justify-center">
+
+            <div class="max-w-6xl mx-auto py-16 px-6 text-center bg-[#1b2431] text-white font-san">
+    <h1 class="font-bold text-4xl mb-2">Architect and Designer Tools and Resources</h1>
+    <h3 class="text-gray-300 mb-12 text-lg">Transform your ideas into reality.</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Product Models -->
+      <div class="bg-[#1b2431]">
+        <img src="herner images/it_home_july_01.jpg.jpeg" alt="Product Models" class="w-full rounded-md shadow-md">
+        <h2 class="font-semibold text-lg mt-4">Product models</h2>
+        <p class="text-gray-400 mt-2 text-sm leading-relaxed">
+          Download models to use in your space-planning application, including Revit, 2D and 3D AutoCAD files, and more.
+        </p>
+      </div>
+
+      <!-- Images -->
+      <div class="bg-[#1b2431]">
+        <img src="herner images/ig_home_bound_screens_20230628.jpg.rendition.480.480.jpg.jpeg" alt="Images" class="w-full rounded-md shadow-md">
+        <h2 class="font-semibold text-lg mt-4">Images</h2>
+        <p class="text-gray-400 mt-2 text-sm leading-relaxed">
+          Explore our collection of images and download the ones you would like to use.
+        </p>
+      </div>
+
+      <!-- Materials -->
+      <div class="bg-[#1b2431]">
+        <img src="herner images/it_home_materials.jpg.jpeg" alt="Materials" class="w-full rounded-md shadow-md">
+        <h2 class="font-semibold text-lg mt-4">Materials</h2>
+        <p class="text-gray-400 mt-2 text-sm leading-relaxed">
+          Explore our vast library of product materials, featuring textiles, finishes, laminates, translucent woods, and veneers.
+        </p>
+      </div>
+
+      </div>
+    </section>
+
+
+     <!-- Section Title -->
+  <div class="text-center py-10">
+    <h1 class="text-3xl font-bold text-gray-900">Explore our products</h1>
+    <p class="text-gray-600 mt-2">
+      Find the right design for enabling your people to do their best.
+    </p>
+  </div>
+
+  <!-- Product Grid -->
+  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-6 pb-10">
+
+    <!-- Image 1 -->
+    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
+      <img src="herner images/it_home_august_06_eur.jpg.rendition.600.600.jpg.jpeg" alt="Seating" class="w-full h-64 object-cover">
+      <div class="p-4 text-center">
+        <h3 class="font-semibold text-gray-800">Seating</h3>
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
+      <img src="herner images/it_home_august_08_eur.jpg.rendition.480.480.jpg.jpeg" alt="Desks and Workspaces" class="w-full h-64 object-cover">
+      <div class="p-4 text-center">
+        <h3 class="font-semibold text-gray-800">Desks and Workspaces</h3>
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
+      <img src="herner images/it_home_august_09_eur.jpg.rendition.480.480.jpg.jpeg" alt="Tables" class="w-full h-64 object-cover">
+      <div class="p-4 text-center">
+        <h3 class="font-semibold text-gray-800">Tables</h3>
+      </div>
+    </div>
+
+    <!-- Image 4 -->
+    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
+      <img src="herner images/it_home_august_06_eur.jpg.rendition.600.600.jpg.jpeg" alt="Storage" class="w-full h-64 object-cover">
+      <div class="p-4 text-center">
+        <h3 class="font-semibold text-gray-800">Storage</h3>
+      </div>
+    </div>
+
+    </div>
+
+    
+
+  <!-- Hero Section -->
+  <section 
+    class="relative bg-cover bg-center h-[90vh] flex items-center bg-white"
+    style="background-image: url('uw_home_home_office_20210513.jpg.rendition.1920.1920.jpg.jpeg')";>
+    
+    <!-- Overlay (optional slight fade for text readability) -->
+    <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+
+    <!-- Content -->
+    <div class="relative max-w-3xl px-8 md:px-16 text-left text-black">
+      <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+        Herman Miller <br> Online Store
+      </h1>
+      <p class="text-lg mt-3 mb-6">
+        Products for your home office or <br> small business
+      </p>
+      <a href="#"
+         class="inline-block bg-black text-white px-6 py-3 font-semibold rounded hover:bg-gray-800 transition">
+         Shop Now
+      </a>
+    </div>
+  </section>
+
+
+ 
+
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 border-t border-gray-300 text-sm bg-gray-100 text-gray-700">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-5 gap-8">
+
+      <!-- Logo -->
+      <div class="flex flex-col items-start space-y-3">
+        <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-white">
+          <i class="fa-solid fa-m"></i>
+        </div>
+      </div>
+
+      <!-- Column 1 -->
+      <div>
+        <h3 class="font-semibold mb-3">Herman Miller</h3>
+        <ul class="space-y-1">
+          <li><a href="#" class="hover:underline">About</a></li>
+          <li><a href="#" class="hover:underline">Awards</a></li>
+          <li><a href="#" class="hover:underline">Better World</a></li>
+          <li><a href="#" class="hover:underline">Careers</a></li>
+          <li><a href="#" class="hover:underline">Investors</a></li>
+          <li><a href="#" class="hover:underline">Press</a></li>
+          <li><a href="#" class="hover:underline">Our Designers</a></li>
+          <li><a href="#" class="hover:underline">Timeline</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div>
+        <h3 class="font-semibold mb-3">For Business</h3>
+        <ul class="space-y-1">
+          <li><a href="#" class="hover:underline">Research</a></li>
+          <li><a href="#" class="hover:underline">Small and Medium Business</a></li>
+          <li><a href="#" class="hover:underline">Business</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div>
+        <h3 class="font-semibold mb-3">Get Help</h3>
+        <ul class="space-y-1">
+          <li><a href="#" class="hover:underline">Customer Service</a></li>
+          <li><a href="#" class="hover:underline">Chair Adjustments</a></li>
+        </ul>
+
+        <h3 class="font-semibold mt-5 mb-3">Contacts</h3>
+        <ul class="space-y-1">
+          <li><a href="#" class="hover:underline">Contact Us</a></li>
+          <li><a href="#" class="hover:underline">Media Relations</a></li>
+          <li><a href="#" class="hover:underline">Become a Dealer</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4 -->
+      <div>
+        <h3 class="font-semibold mb-3">Shop</h3>
+        <ul class="space-y-1">
+          <li><a href="#" class="hover:underline">Online</a></li>
+          <li><a href="#" class="hover:underline">Find a Dealer</a></li>
+          <li><a href="#" class="hover:underline">Showrooms</a></li>
+        </ul>
+
+        <div class="mt-6">
+          <h3 class="font-semibold mb-2">Sign up for our newsletter</h3>
+          <button class="bg-white border border-gray-400 px-4 py-2 text-sm font-medium hover:bg-gray-50">Email sign up</button>
+        </div>
+
+        <div class="mt-6">
+          <h3 class="font-semibold mb-2">Follow Us</h3>
+          <div class="flex space-x-4 text-lg">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom line -->
+    <div class="max-w-7xl mx-auto px-6 py-6 border-t border-gray-300 text-xs text-gray-500 flex flex-col md:flex-row justify-between items-center space-y-3 md:space-y-0">
+      <div class="flex items-center space-x-2">
+        <i class="fa-solid fa-flag"></i>
+        <a href="#" class="hover:underline">Change Country</a>
+      </div>
+
+      <div class="flex flex-wrap justify-center space-x-4">
+        <a href="#" class="hover:underline">Privacy Notice</a>
+        <a href="#" class="hover:underline">Cookie Notice</a>
+        <a href="#" class="hover:underline">Terms of Use</a>
+        <a href="#" class="hover:underline">Accessibility Statement</a>
+        <a href="#" class="hover:underline">Legal</a>
+        <a href="#" class="hover:underline">Sitemap</a>
+      </div>
+    </div>
+
+    <div class="text-center text-xs text-gray-500 py-3 border-t border-gray-300">
+      © 2025 Herman Miller, Inc. — Part of the MillerKnoll collective
+    </div>
+  </footer>
+
+
+ 
+</body>
+
+</html>
