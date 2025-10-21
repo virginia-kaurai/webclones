@@ -1,355 +1,309 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Top Navbar Clone</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
 </head>
-<link rel="stylesheet" href="style.css">
-<body class="bg-white">
-
-  <!-- Top Navbar -->
-  <div class="w-full bg-[#f9f3f1] border-b border-gray-300 text-sm text-gray-700">
-    <div class="max-w-screen-xl mx-auto flex justify-between items-center px-4 py-2">
-
-      <!-- Left Section -->
-      <div class="flex items-center space-x-4">
-        <a href="#" class="hover:underline">Shop for Home</a>
-        <a href="#" class="font-semibold text-gray-900 border-l border-gray-300 pl-4 hover:underline">Workplace</a>
-      </div>
-
-      <!-- Middle Section -->
-      <div class="hidden md:flex items-center space-x-6">
-        <a href="#" class="hover:underline">Where to Buy</a>
-        <a href="#" class="hover:underline">Customer Service</a>
-        <a href="#" class="hover:underline">Contact Us</a>
-        <a href="#" class="hover:underline">Become a Dealer</a>
-      </div>
-
-      <!-- Right Section -->
-      <div class="flex items-center space-x-2">
-        <!-- Simple flag icon (you can replace with any icon later) -->
-        <div class="w-4 h-3 bg-gray-600"></div>
-        <a href="#" class="hover:underline">Change Location</a>
-      </div>
-
-    </div>
-  </div>
-
-
-  <!--Bottom nav bar-->
-
-  <div class="bg-white">
-    <div class="flex flex-col md:flex-row justify-between items-center py-4 px-6">
-      <!-- Logo -->
-      <h1 class="text-xl font-bold mb-4 md:mb-0">Herman Miller</h1>
-      
-      <!-- Navigation -->
-      <ul class="text-black font-semibold flex flex-wrap justify-center gap-4 md:gap-6">  
-        <li><a href="#" class="hover:text-gray-600">Products</a></li>
-        <li><a href="#" class="hover:text-gray-600">Solutions</a></li>
-        <li><a href="#" class="hover:text-gray-600">Resources</a></li>
-        <li><a href="#" class="hover:text-gray-600">Knowledge</a></li>
-        <li><a href="#" class="hover:text-gray-600">Stories</a></li>
-        <li><a href="#" class="hover:text-gray-600">Work from Home</a></li>
-        <li><a href="#" class="hover:text-gray-600">About</a></li>
-        <li><a href="#" class="hover:text-gray-600">Customer</a></li>
-      </ul>
-
-      <input class="border border-gray-400 rounded-md p-3" type="text" placeholder="search">
-    </div>
-
-    <!--content-->
-    <div id="page1" class="relative w-full h-screen bg-center bg-no-repeat bg-contain bg-cover z-0">
-      <div class="absolute inset-0 z-10 px-8 md:px-16">
-        <div class="grid grid-cols-1 h-full items-center">
-          <div class="max-w-md">
-            <!-- Grid container for content -->
-            <div class="grid grid-cols-1 gap-y-6">
-              <!-- Column 1: Heading -->
-              <h1 class="text-4xl md:text-5xl font-bold">Bay Work Pod</h1>
-              
-              <!-- Column 2: Description -->
-              <p class="text-xl md:text-2xl font-light leading-relaxed">
-                Great for taking a call. Also ideal<br>
-                for focused work and privacy,<br>
-                resetting or reflection.
-              </p>
-              
-              <!-- Column 3: Divider -->
-              <div class="w-full h-px bg-gray-300"></div>
-              
-              <!-- Column 4: Button -->
-              <button class="bg-black text-white font-semibold px-6 py-3 rounded-md hover:bg-gray-800 transition duration-300 w-fit">
-                Explore now
-              </button>
+<body class="bg-black text-white">
+    <!-- HERO SECTION -->
+    <section>
+        <div class="relative h-screen bg-cover bg-center border-b-8 border-gray-800" 
+             style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0.8) 100%), url('istockphoto-2206000241-1024x1024.jpg');">
+            
+            <!-- Navigation -->
+            <div class="flex justify-between items-center px-4 py-4 md:px-12 md:py-6">
+                <div class="text-red-600 text-2xl md:text-4xl font-bold">NETFLIX</div>
+                <button class="bg-red-600 text-white px-3 py-1 md:px-4 md:py-2 rounded text-sm md:text-base font-medium hover:bg-red-700 transition">
+                    Sign In
+                </button>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!--images-->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10 px-8 justify-items-center">
-      
-      <!--first image-->
-      <div class="max-w-xs text-center overflow-hidden">
-        <img src="herner images/ig_home_london_showroom_20241029.jpg.rendition.480.480.jpg.jpeg" alt="london showroom" class="w-full h-auto rounded-lg transition-transform duration-700 ease-out hover:scale-110">
-        <div class="mt-4">
-          <a href="#" class="font-bold text-lg block hover:text-gray-600">Now open in Clerkwell</a>
-          <a href="#" class="text-gray-600 text-sm block mt-2 hover:text-gray-800">New Herman Miller showroom and store in London</a>
-        </div>
-      </div>
-
-      <!--second image-->
-      <div class="max-w-xs text-center overflow-hidden">
-        <img src="herner images/ig_home_civic_tables_20240425.jpg.rendition.768.768.jpg.jpeg" alt="civic table" class="w-full h-auto rounded-lg  transition-transform duration-700 ease-out hover:scale-110">
-        <div class="mt-4">
-          <a href="#" class="font-bold text-lg block hover:text-gray-600">More Ways to top-off your space</a>
-          <a href="#" class="text-gray-600 text-sm block mt-2 hover:text-gray-800">Through variety in height shape and finish, civic tables offer you more freedom of expression</a>
-        </div>
-      </div>
-
-      <!--third image-->
-      <div class="max-w-xs text-center overflow-hidden">
-        <img src="herner images/ig_home_oe1_20240124.jpg.rendition.768.768.jpg.jpeg" alt="office equipment" class="w-full h-auto rounded-lg transition-transform duration-700 ease-out hover:scale-110">
-        <div class="mt-4">
-          <a href="#" class="font-bold text-lg block hover:text-gray-600">O1EO workspace connection enhanced</a>
-          <a href="#" class="text-gray-600 text-sm block mt-2 hover:text-gray-800">O1EO gives workspaces and people even more ways to reconfigure workspace</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-            <!--text-content-->
-
-            <div class="flex items-center justify-center text-3xl text-bold font-bold sm:text-2xl md:text-4xl  ">
-
-              <p class="text-gray-700 my-16">
-                At Herman Miller, we want you to do great<br>
-                things. That’s why we make problem-<br>
-                solving designs that are as beautiful as<br>
-                they are useful.
-              </p>
+            
+            <!-- Hero Content -->
+            <div class="flex flex-col justify-center items-center text-center h-full px-4 md:px-8 max-w-4xl mx-auto">
+                <h1 class="text-white text-3xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6">
+                    Unlimited movies, TV shows, and more
+                </h1>
+                <h2 class="text-white text-lg md:text-2xl lg:text-3xl mb-4 md:mb-6">
+                    Start at ksh 200. Cancel anytime.
+                </h2>
+                <p class="text-white text-base md:text-xl mb-6 md:mb-8 max-w-2xl">
+                    Ready to watch? Enter your email to create or restart your membership.
+                </p>
+                
+                <!-- Email Form -->
+                <div class="w-full max-w-2xl">
+                    <div class="flex flex-col md:flex-row gap-4">
+                        <input type="email" 
+                               placeholder="Email address" 
+                               class="flex-grow bg-black/70 border border-gray-500 rounded px-4 py-3 md:py-4 text-white placeholder-gray-400 focus:outline-none focus:border-white">
+                        <button class="bg-red-600 text-white px-6 py-3 md:py-4 rounded text-lg md:text-xl font-medium hover:bg-red-700 transition flex items-center justify-center">
+                            Get Started 
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
             </div>
-
-<section class="bg-[#1b2431] min-h-screen flex flex-col justify-center">
-
-            <div class="max-w-6xl mx-auto py-16 px-6 text-center bg-[#1b2431] text-white font-san">
-    <h1 class="font-bold text-4xl mb-2">Architect and Designer Tools and Resources</h1>
-    <h3 class="text-gray-300 mb-12 text-lg">Transform your ideas into reality.</h3>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-      <!-- Product Models -->
-      <div class="bg-[#1b2431]">
-        <img src="herner images/it_home_july_01.jpg.jpeg" alt="Product Models" class="w-full rounded-md shadow-md">
-        <h2 class="font-semibold text-lg mt-4">Product models</h2>
-        <p class="text-gray-400 mt-2 text-sm leading-relaxed">
-          Download models to use in your space-planning application, including Revit, 2D and 3D AutoCAD files, and more.
-        </p>
-      </div>
-
-      <!-- Images -->
-      <div class="bg-[#1b2431]">
-        <img src="herner images/ig_home_bound_screens_20230628.jpg.rendition.480.480.jpg.jpeg" alt="Images" class="w-full rounded-md shadow-md">
-        <h2 class="font-semibold text-lg mt-4">Images</h2>
-        <p class="text-gray-400 mt-2 text-sm leading-relaxed">
-          Explore our collection of images and download the ones you would like to use.
-        </p>
-      </div>
-
-      <!-- Materials -->
-      <div class="bg-[#1b2431]">
-        <img src="herner images/it_home_materials.jpg.jpeg" alt="Materials" class="w-full rounded-md shadow-md">
-        <h2 class="font-semibold text-lg mt-4">Materials</h2>
-        <p class="text-gray-400 mt-2 text-sm leading-relaxed">
-          Explore our vast library of product materials, featuring textiles, finishes, laminates, translucent woods, and veneers.
-        </p>
-      </div>
-
-      </div>
+        </div>
     </section>
 
-
-     <!-- Section Title -->
-  <div class="text-center py-10">
-    <h1 class="text-3xl font-bold text-gray-900">Explore our products</h1>
-    <p class="text-gray-600 mt-2">
-      Find the right design for enabling your people to do their best.
-    </p>
-  </div>
-
-  <!-- Product Grid -->
-  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-6 pb-10">
-
-    <!-- Image 1 -->
-    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
-      <img src="herner images/it_home_august_06_eur.jpg.rendition.600.600.jpg.jpeg" alt="Seating" class="w-full h-64 object-cover">
-      <div class="p-4 text-center">
-        <h3 class="font-semibold text-gray-800">Seating</h3>
-      </div>
-    </div>
-
-    <!-- Image 2 -->
-    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
-      <img src="herner images/it_home_august_08_eur.jpg.rendition.480.480.jpg.jpeg" alt="Desks and Workspaces" class="w-full h-64 object-cover">
-      <div class="p-4 text-center">
-        <h3 class="font-semibold text-gray-800">Desks and Workspaces</h3>
-      </div>
-    </div>
-
-    <!-- Image 3 -->
-    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
-      <img src="herner images/it_home_august_09_eur.jpg.rendition.480.480.jpg.jpeg" alt="Tables" class="w-full h-64 object-cover">
-      <div class="p-4 text-center">
-        <h3 class="font-semibold text-gray-800">Tables</h3>
-      </div>
-    </div>
-
-    <!-- Image 4 -->
-    <div class="bg-white shadow-sm rounded-lg overflow-hidden hover:shadow-md transition">
-      <img src="herner images/it_home_august_06_eur.jpg.rendition.600.600.jpg.jpeg" alt="Storage" class="w-full h-64 object-cover">
-      <div class="p-4 text-center">
-        <h3 class="font-semibold text-gray-800">Storage</h3>
-      </div>
-    </div>
-
-    </div>
-
-    
-
-  <!-- Hero Section -->
-  <section 
-    class="relative bg-cover bg-center h-[90vh] flex items-center bg-white"
-    style="background-image: url('uw_home_home_office_20210513.jpg.rendition.1920.1920.jpg.jpeg')";>
-    
-    <!-- Overlay (optional slight fade for text readability) -->
-    <div class="absolute inset-0 bg-black bg-opacity-20"></div>
-
-    <!-- Content -->
-    <div class="relative max-w-3xl px-8 md:px-16 text-left text-black">
-      <h1 class="text-4xl md:text-5xl font-bold leading-tight">
-        Herman Miller <br> Online Store
-      </h1>
-      <p class="text-lg mt-3 mb-6">
-        Products for your home office or <br> small business
-      </p>
-      <a href="#"
-         class="inline-block bg-black text-white px-6 py-3 font-semibold rounded hover:bg-gray-800 transition">
-         Shop Now
-      </a>
-    </div>
-  </section>
-
-
- 
-
-
-  <!-- Footer -->
-  <footer class="bg-gray-100 border-t border-gray-300 text-sm bg-gray-100 text-gray-700">
-    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-5 gap-8">
-
-      <!-- Logo -->
-      <div class="flex flex-col items-start space-y-3">
-        <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-white">
-          <i class="fa-solid fa-m"></i>
+    <!-- TRENDING NOW SECTION -->
+    <section class="py-8 px-4 md:px-12 bg-black">
+        <h2 class="text-2xl md:text-3xl font-bold mb-6 text-white">Trending Now</h2>
+        
+        <div class="relative group">
+            <!-- Left scroll button -->
+            <button onclick="scrollLeft()" class="absolute left-0 top-1/2 transform -translate-y-1/2 z-10 bg-black bg-opacity-50 h-full w-12 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <i class="fas fa-chevron-left text-2xl text-white"></i>
+            </button>
+            
+            <!-- Trending movies container -->
+            <div id="trendingContainer" class="flex space-x-4 overflow-x-auto scrollbar-hide pb-4 scroll-smooth">
+                <!-- Card 1 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABeC9pSfOmTAS-gOI3ZonLcYlE6IPYTUYVcDp3r9-Z7rZg30vnvciTkBDkJNHKlwSmNRItL9SJx_egPq3UHa9vyvSMEkhRrPg4Iw_1.webp" class="rounded-md" alt="Beauty in Black">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">1</span>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABWrTjWMrsToh9vAoz8rKrhSSHdJW6bmhL8Lvv63zCy1lo3O1TFqvZH4U80xS1vDJJV00sc97Ntd2b1Y1vh3v4SIs60pAtWC6pottJ80j5h4ITJPEURiTJEH4O_a47L1S0qlG.webp" class="rounded-md" alt="Wednesday">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">2</span>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABT--QQ4wqsTMWqkL6PgOy_oo2fHHQ4bFXtP1fEPAZz90nMu3qRQHp1v0eOYP5smMrCHZl1B7ZsgEdJHueVRy3sMN3naXuwV7WR9VrEtQ5ETXLljqiAcT1TeV3zw1bBrtT-m9_1.webp" class="rounded-md" alt="Fatal Seduction">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">3</span>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABSEduBEMXGXqzbH5s41iFBrwuVTvrF2upU_7TK1jvPhVpk-OD2QYjsfq7NuAQpbFpXJjqVGjUDPn5Dx7emyaR2maUrc6LAb9b6cfwB8i9eJqR5yoWCm4RoU6xFj4wpVlVlOu_1.webp" class="rounded-md" alt="Ruth & Boaz">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">4</span>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABeC9pSfOmTAS-gOI3ZonLcYlE6IPYTUYVcDp3r9-Z7rZg30vnvciTkBDkJNHKlwSmNRItL9SJx_egPq3UHa9vyvSMEkhRrPg4Iw_1.webp" class="rounded-md" alt="Alice in Borderland">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">5</span>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABeysJ_o0Fqo2Esnk8H3hp3V1VarIGpeg_GoiaL3A4_BLVb29OEEM1b17gQxKFblxZaEl42kzUG8QkRINoZ4HHxAN8N-WoN_YF_fcPYgiIiq03s81yru4DEvGn7SiPnW55-JK_1.webp" class="rounded-md" alt="Stranger Things">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">6</span>
+                </div>
+                
+                <!-- Card 7 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABaW57jWqw0Gs9gqgmW816THwyNfPqphIiruQRFy9KXtt9PTPJpB4kzDKriPcpNjPKCj0itu1Yfjl-CR8rGEokBHPKE4O9lZQHXHRRpUHEelwoKk8lOf4gqlws-HnR2iZeSk4_1.webp" class="rounded-md" alt="The Crown">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">7</span>
+                </div>
+                
+                <!-- Card 8 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABaU-Ki_r5wp_2bzjNRM2WnBHvqVB1PuPrIO1USW9hn6Va5N_Ql7YzEMr9Y1QVTqpRmihzJMA2g2DuyVA4Tkz8TPQD3DHC7ZkYGL85vmB2-nb6NpgHr45NIbQmDCPMal2zzA3_1.webp" class="rounded-md" alt="Black Mirror">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">8</span>
+                </div>
+                
+                <!-- Card 9 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABT--QQ4wqsTMWqkL6PgOy_oo2fHHQ4bFXtP1fEPAZz90nMu3qRQHp1v0eOYP5smMrCHZl1B7ZsgEdJHueVRy3sMN3naXuwV7WR9VrEtQ5ETXLljqiAcT1TeV3zw1bBrtT-m9_1.webp" class="rounded-md" alt="Breaking Bad">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">9</span>
+                </div>
+                
+                <!-- Card 10 -->
+                <div class="relative flex-shrink-0 w-40 md:w-56 transition-transform duration-300 hover:scale-105 hover:z-20">
+                    <img src="AAAABaU-Ki_r5wp_2bzjNRM2WnBHvqVB1PuPrIO1USW9hn6Va5N_Ql7YzEMr9Y1QVTqpRmihzJMA2g2DuyVA4Tkz8TPQD3DHC7ZkYGL85vmB2-nb6NpgHr45NIbQmDCPMal2zzA3.webp" class="rounded-md" alt="Money Heist">
+                    <span class="absolute bottom-2 left-2 text-5xl font-bold text-white">10</span>
+                </div>
+            </div>
+            
+            <!-- Right scroll button -->
+            <button onclick="scrollRight()" class="absolute right-0 top-1/2 transform -translate-y-1/2 z-10 bg-black bg-opacity-50 h-full w-12 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <i class="fas fa-chevron-right text-2xl text-white"></i>
+            </button>
         </div>
-      </div>
+    </section>
 
-      <!-- Column 1 -->
-      <div>
-        <h3 class="font-semibold mb-3">Herman Miller</h3>
-        <ul class="space-y-1">
-          <li><a href="#" class="hover:underline">About</a></li>
-          <li><a href="#" class="hover:underline">Awards</a></li>
-          <li><a href="#" class="hover:underline">Better World</a></li>
-          <li><a href="#" class="hover:underline">Careers</a></li>
-          <li><a href="#" class="hover:underline">Investors</a></li>
-          <li><a href="#" class="hover:underline">Press</a></li>
-          <li><a href="#" class="hover:underline">Our Designers</a></li>
-          <li><a href="#" class="hover:underline">Timeline</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 2 -->
-      <div>
-        <h3 class="font-semibold mb-3">For Business</h3>
-        <ul class="space-y-1">
-          <li><a href="#" class="hover:underline">Research</a></li>
-          <li><a href="#" class="hover:underline">Small and Medium Business</a></li>
-          <li><a href="#" class="hover:underline">Business</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 3 -->
-      <div>
-        <h3 class="font-semibold mb-3">Get Help</h3>
-        <ul class="space-y-1">
-          <li><a href="#" class="hover:underline">Customer Service</a></li>
-          <li><a href="#" class="hover:underline">Chair Adjustments</a></li>
-        </ul>
-
-        <h3 class="font-semibold mt-5 mb-3">Contacts</h3>
-        <ul class="space-y-1">
-          <li><a href="#" class="hover:underline">Contact Us</a></li>
-          <li><a href="#" class="hover:underline">Media Relations</a></li>
-          <li><a href="#" class="hover:underline">Become a Dealer</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 4 -->
-      <div>
-        <h3 class="font-semibold mb-3">Shop</h3>
-        <ul class="space-y-1">
-          <li><a href="#" class="hover:underline">Online</a></li>
-          <li><a href="#" class="hover:underline">Find a Dealer</a></li>
-          <li><a href="#" class="hover:underline">Showrooms</a></li>
-        </ul>
-
-        <div class="mt-6">
-          <h3 class="font-semibold mb-2">Sign up for our newsletter</h3>
-          <button class="bg-white border border-gray-400 px-4 py-2 text-sm font-medium hover:bg-gray-50">Email sign up</button>
+    <!-- MORE REASONS TO JOIN SECTION -->
+    <section class="py-16 px-6 max-w-7xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8">More Reasons to Join</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1 -->
+            <div class="bg-gradient-to-b from-[#1a103d] to-[#0d021a] rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-3">Enjoy on your TV</h3>
+                <p class="text-gray-300">Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+                <img src="5465514a-6af8-4046-bf32-ed866d7b9cde.svg" alt="TV Icon">
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="bg-gradient-to-b from-[#1a103d] to-[#0d021a] rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-3">Download your shows to watch offline</h3>
+                <p class="text-gray-300">Save your favorites easily and always have something to watch.</p>
+                <img src="5465514a-6af8-4046-bf32-ed866d7b9cde.svg" alt="Download Icon">
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="bg-gradient-to-b from-[#1a103d] to-[#0d021a] rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-3">Watch everywhere</h3>
+                <p class="text-gray-300">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                <img src="ab7a2b6e-de3f-4753-8bca-1586b488f365.svg" alt="Devices Icon">
+            </div>
+            
+            <!-- Card 4 -->
+            <div class="bg-gradient-to-b from-[#1a103d] to-[#0d021a] rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <h3 class="text-xl font-semibold mb-3">Create profiles for kids</h3>
+                <p class="text-gray-300">Send kids on adventures with their favorite characters in a space made just for them — free with your membership.</p>
+                <img src="5465514a-6af8-4046-bf32-ed866d7b9cde.svg" alt="Kids Icon">
+            </div>
         </div>
+    </section>
 
-        <div class="mt-6">
-          <h3 class="font-semibold mb-2">Follow Us</h3>
-          <div class="flex space-x-4 text-lg">
-            <a href="#"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
-          </div>
+    <!-- FAQ SECTION -->
+    <div class="border-b-8 border-gray-800 py-12 md:py-16">
+        <div class="container mx-auto px-4 md:px-12 max-w-4xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-center mb-8 md:mb-12">Frequently Asked Questions</h2>
+            <div class="space-y-2 mb-8 md:mb-12">
+                <!-- FAQ Item 1 -->
+                <div class="bg-gray-800 rounded">
+                    <button class="w-full text-left p-4 md:p-6 text-lg md:text-2xl flex justify-between items-center">
+                        What is Netflix?
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="bg-gray-800 rounded">
+                    <button class="w-full text-left p-4 md:p-6 text-lg md:text-2xl flex justify-between items-center">
+                        How much does Netflix cost?
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="bg-gray-800 rounded">
+                    <button class="w-full text-left p-4 md:p-6 text-lg md:text-2xl flex justify-between items-center">
+                        Where can I watch?
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="bg-gray-800 rounded">
+                    <button class="w-full text-left p-4 md:p-6 text-lg md:text-2xl flex justify-between items-center">
+                        How do I cancel?
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="bg-gray-800 rounded">
+                    <button class="w-full text-left p-4 md:p-6 text-lg md:text-2xl flex justify-between items-center">
+                        What can I watch on Netflix?
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- FAQ Item 6 -->
+                <div class="bg-gray-800 rounded">
+                    <button class="w-full text-left p-4 md:p-6 text-lg md:text-2xl flex justify-between items-center">
+                        Is Netflix good for kids?
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <p class="text-base md:text-xl mb-6 md:mb-8">Ready to watch? Enter your email to create or restart your membership.</p>
+                <div class="flex flex-col md:flex-row gap-4 max-w-2xl mx-auto">
+                    <input type="email" 
+                           placeholder="Email address" 
+                           class="flex-grow bg-black/70 border border-gray-500 rounded px-4 py-3 md:py-4 text-white placeholder-gray-400 focus:outline-none focus:border-white">
+                    <button class="bg-red-600 text-white px-6 py-3 md:py-4 rounded text-lg md:text-xl font-medium hover:bg-red-700 transition flex items-center justify-center">
+                        Get Started 
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
 
-    <!-- Bottom line -->
-    <div class="max-w-7xl mx-auto px-6 py-6 border-t border-gray-300 text-xs text-gray-500 flex flex-col md:flex-row justify-between items-center space-y-3 md:space-y-0">
-      <div class="flex items-center space-x-2">
-        <i class="fa-solid fa-flag"></i>
-        <a href="#" class="hover:underline">Change Country</a>
-      </div>
-
-      <div class="flex flex-wrap justify-center space-x-4">
-        <a href="#" class="hover:underline">Privacy Notice</a>
-        <a href="#" class="hover:underline">Cookie Notice</a>
-        <a href="#" class="hover:underline">Terms of Use</a>
-        <a href="#" class="hover:underline">Accessibility Statement</a>
-        <a href="#" class="hover:underline">Legal</a>
-        <a href="#" class="hover:underline">Sitemap</a>
-      </div>
+    <!-- FOOTER -->
+    <div class="py-12 md:py-16 text-gray-400">
+        <div class="container mx-auto px-4 md:px-12 max-w-4xl">
+            <p class="mb-8">Questions? Call 1-844-505-2993</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <a href="#" class="hover:underline">FAQ</a>
+                <a href="#" class="hover:underline">Help Center</a>
+                <a href="#" class="hover:underline">Account</a>
+                <a href="#" class="hover:underline">Media Center</a>
+                <a href="#" class="hover:underline">Investor Relations</a>
+                <a href="#" class="hover:underline">Jobs</a>
+                <a href="#" class="hover:underline">Ways to Watch</a>
+                <a href="#" class="hover:underline">Terms of Use</a>
+                <a href="#" class="hover:underline">Privacy</a>
+                <a href="#" class="hover:underline">Cookie Preferences</a>
+                <a href="#" class="hover:underline">Corporate Information</a>
+                <a href="#" class="hover:underline">Contact Us</a>
+                <a href="#" class="hover:underline">Speed Test</a>
+                <a href="#" class="hover:underline">Legal Notices</a>
+                <a href="#" class="hover:underline">Only on Netflix</a>
+            </div>
+            <div class="mb-4">
+                <select class="bg-black border border-gray-500 rounded p-2 text-white">
+                    <option>English</option>
+                    <option>Español</option>
+                </select>
+            </div>
+            <p>Netflix United States</p>
+        </div>
     </div>
 
-    <div class="text-center text-xs text-gray-500 py-3 border-t border-gray-300">
-      © 2025 Herman Miller, Inc. — Part of the MillerKnoll collective
-    </div>
-  </footer>
+    <script>
+        function scrollLeft() {
+            const container = document.getElementById('trendingContainer');
+            container.scrollBy({
+                left: -300,
+                behavior: 'smooth'
+            });
+        }
 
-
- 
+        function scrollRight() {
+            const container = document.getElementById('trendingContainer');
+            container.scrollBy({
+                left: 300,
+                behavior: 'smooth'
+            });
+        }
+    </script>
 </body>
-
 </html>
